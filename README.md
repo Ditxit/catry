@@ -1,6 +1,6 @@
-# Guard
+# Catry
 
-A simple async/sync guard function for safe error handling in Node.js and browser.
+A simple async/sync catry function for safe error handling in Node.js and browser.
 
 ## Installation
 

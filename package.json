@@ -1,6 +1,6 @@
 {
     "name": "catry",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": "Manish Gautam <gau.manish77@gmail.com>",
     "license": "MIT",
     "description": "A simple async/sync catry function for safe error handling in Node.js and browser",
