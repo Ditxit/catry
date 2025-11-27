@@ -1,0 +1,44 @@
+{
+    "name": "catry",
+    "version": "1.0.0",
+    "author": "Manish Gautam <gau.manish77@gmail.com>",
+    "license": "MIT",
+    "description": "A simple async/sync catry function for safe error handling in Node.js and browser",
+    "main": "src/index.js",
+    "type": "module",
+    "bin": {
+        "catry": "./src/index.js"
+    },
+    "scripts": {
+        "build": "echo 'No build step required for JS version'",
+        "test": "jest",
+        "prepublishOnly": "npm test"
+    },
+    "keywords": [
+        "error",
+        "try",
+        "catch"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ditxit/catry.git"
+    },
+    "bugs": {
+        "url": "https://github.com/ditxit/catry/issues"
+    },
+    "homepage": "https://github.com/ditxit/catry#readme",
+    "devDependencies": {
+        "jest": "^29.7.0"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "files": [
+        "src/**/*.js",
+        "README.md",
+        "LICENSE"
+    ],
+    "publishConfig": {
+        "access": "public"
+    }
+}
